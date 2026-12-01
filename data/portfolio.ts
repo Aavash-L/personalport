@@ -70,10 +70,10 @@ export const EXPERIENCE: ExperienceItem[] = [
   },
   {
     id: "verizon",
-    dateRange: "Jun 2025 — Aug 2025",
+    dateRange: "May 2026 — Aug 2026",
     role: "Software Engineering Intern",
     company: "Verizon",
-    location: "REMOTE",
+    location: "IRVING, TX",
     description: "Shipped React/TypeScript components to production on a payments team.",
     bullets: [
       "Developed React.js components for payment processing workflows using TypeScript",
@@ -151,8 +151,8 @@ export const CONTACT_LINKS: ContactLink[] = [
   },
   {
     platform: "LINKEDIN",
-    value: "linkedin.com/in/aavash-lamichhane-1068622a5",
-    href: "https://www.linkedin.com/in/aavash-lamichhane-1068622a5/",
+    value: "linkedin.com/in/aavashlamichhane",
+    href: "https://www.linkedin.com/in/aavashlamichhane/",
   },
   {
     platform: "GITHUB",
