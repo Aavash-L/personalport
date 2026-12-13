@@ -56,11 +56,11 @@ export const EXPERIENCE: ExperienceItem[] = [
   {
     id: "rotgen",
     dateRange: "Feb 2026 — Present",
-    role: "Developer",
+    role: "Sole Developer",
     company: "Rotgen.org",
     location: "REMOTE",
     description:
-      "Developer of Rotgen.org, an AI-powered short-form video platform for creators.",
+      "Sole developer of Rotgen.org, an AI-powered short-form video platform for creators.",
     bullets: [
       "Built and shipped the full product end-to-end: Next.js 15, TypeScript, Tailwind, deployed on Vercel",
       "Integrated AI video generation pipeline with direct publishing to YouTube, TikTok, and Instagram via OAuth",
