@@ -16,7 +16,7 @@ export async function GET() {
           <div style={{display:'flex',fontSize:28,color:'#a6aba3',marginTop:28}}>Thoughtful software. Real-world work.</div>
         </div>
         <div style={{display:'flex',flexDirection:'column',gap:14}}>
-          <div style={{display:'flex',fontSize:23}}>SWE intern at Verizon · Sole developer of Rotgen</div>
+          <div style={{display:'flex',fontSize:23}}>Sole developer of Rotgen · Founder of ClearForge Labs</div>
           <div style={{display:'flex',fontSize:19,color:'#ed7056'}}>aavashlamichhane.com ↗</div>
         </div>
       </div>

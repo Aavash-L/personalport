@@ -69,20 +69,6 @@ export const EXPERIENCE: ExperienceItem[] = [
     ],
   },
   {
-    id: "verizon",
-    dateRange: "May 2026 — Aug 2026",
-    role: "Software Engineering Intern",
-    company: "Verizon",
-    location: "IRVING, TX",
-    description: "Shipped React/TypeScript components to production on a payments team.",
-    bullets: [
-      "Developed React.js components for payment processing workflows using TypeScript",
-      "Enhanced two-installment payment feature with validation logic and modal confirmation flows",
-      "Troubleshot cross-browser compatibility issues in payment forms and modal dialogs",
-      "Collaborated with senior engineers to debug and improve internal systems",
-    ],
-  },
-  {
     id: "portlock",
     dateRange: "Jan 2024 — Present",
     role: "Founder",
@@ -163,7 +149,7 @@ export const CONTACT_LINKS: ContactLink[] = [
 
 export const BIO = [
   "I’m a junior studying Computer Science at Rutgers–New Brunswick, with an Economics minor, graduating in 2028. I’m targeting Summer 2027 software engineering internships.",
-  "I previously shipped React and TypeScript components to production on a payments team at Verizon. My portfolio brings together product development, client work through ClearForge Labs, and source-linked technical walkthroughs.",
+  "My portfolio brings together product development at Rotgen, client work through ClearForge Labs, and source-linked technical walkthroughs.",
   "I’m based in New Jersey and open to New York City opportunities. I’m available full-time in summer and part-time during the semester, and open to a Fall 2026 co-op or winter program.",
 ];
 export const TOOLBOX = [
@@ -182,10 +168,10 @@ export const SITE = {
   contactTitle: "Let’s build\nsomething useful.",
   contactText: "Seeking Summer 2027 SWE internships. Full-time in summer; part-time during the semester. Also open to a Fall 2026 co-op or winter program. Based in NJ, open to NYC.",
   chapters: [
-    { label: "01 / NICE TO MEET YOU", title: "Hey, I’m\nAavash.", body: "Rutgers CS junior. Previously SWE intern at Verizon. Building for the web.", detail: "Summer 2027 SWE internships · NJ / NYC · Class of 2028", link: "Explore the work", href: "#work" },
+    { label: "01 / NICE TO MEET YOU", title: "Hey, I’m\nAavash.", body: "Rutgers CS junior. Building for the web.", detail: "Summer 2027 SWE internships · NJ / NYC · Class of 2028", link: "Explore the work", href: "#work" },
     { label: "THE PRODUCT", title: "From idea\nto shipped.", body: "Rotgen. AI-powered short-form video generation for creators.", detail: "$30K MRR · owner-reported product context", link: "Visit Rotgen", href: "https://rotgen.org" },
     { label: "THE RANGE", title: "Built for\nreal businesses.", body: "Restaurant ordering. Contractor discovery. Salon booking. Software with a purpose.", detail: "Wings Citi Cafe · True Star · Urmi", link: "See selected work", href: "#work" },
-    { label: "WHAT I BRING", title: "More than\nthe interface.", body: "Production experience at Verizon. Product development at Rotgen.", detail: "Experience + toolbox", link: "Read the experience", href: "#experience" },
+    { label: "WHAT I BRING", title: "More than\nthe interface.", body: "Product development at Rotgen. Client work through ClearForge Labs.", detail: "Experience + toolbox", link: "Read the experience", href: "#experience" },
     { label: "LET’S CONNECT", title: "Let’s build\nsomething useful.", body: "A conversation is a good place to start.", detail: "Summer 2027 SWE internships", link: "Get in touch", href: "#contact" },
   ],
 };

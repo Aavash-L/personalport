@@ -29,7 +29,6 @@
       ['$ ./boot --portfolio aavash', 'cmd'],
       ['  compiling   rotgen ............. ok', ''],
       ['  linking     clearforge labs .... ok', ''],
-      ['  loading     verizon payments ... ok', ''],
       ['  pricing     cs + econ ’28 ...... ok', ''],
       ['  ready.', 'ok']
     ];

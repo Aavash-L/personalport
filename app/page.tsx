@@ -8,10 +8,6 @@ export default function Home() {
   const projects = [...PROJECTS].sort((a,b) => Number(b.id === "rotgen") - Number(a.id === "rotgen"));
   return <>
     <ScrollStory />
-    <aside className="recruiter-summary section" aria-label="Engineering background">
-      <div><span className="eyebrow">PRODUCTION EXPERIENCE</span><h2>Previously, SWE intern at Verizon.</h2><p>Shipped React and TypeScript components to production on a payments team during Summer 2025.</p></div>
-      <a className="button" href="#experience">View experience ↓</a>
-    </aside>
     <section id="work" className="section work-section">
       <div className="section-top"><span className="eyebrow">02 / SELECTED WORK</span><span className="minor">INDEPENDENT BUILDS · CLIENT WORK</span></div>
       <h2>{SITE.workTitle}</h2>

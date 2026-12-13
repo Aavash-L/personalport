@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.aavashlamichhane.com"),
   title: "Aavash Lamichhane — Software Developer",
   description:
-    "Thoughtful software, real-world work. Rutgers CS student and former Verizon SWE intern. Explore my projects and how they work.",
+    "Thoughtful software, real-world work. Rutgers CS student building Rotgen and ClearForge Labs. Explore my projects and how they work.",
   keywords: [
     "Aavash Lamichhane",
     "full-stack developer",
@@ -47,17 +47,17 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Aavash Lamichhane — Software Developer",
     description:
-      "Thoughtful software, real-world work. Rutgers CS student and former Verizon SWE intern. Explore my projects and how they work.",
+      "Thoughtful software, real-world work. Rutgers CS student building Rotgen and ClearForge Labs. Explore my projects and how they work.",
     url: "https://www.aavashlamichhane.com",
     siteName: "Aavash Lamichhane",
-    images: [{ url: "/share-card", width: 1200, height: 630, type: "image/png", alt: "Aavash Lamichhane — Software Developer, Rutgers CS, previously Verizon" }],
+    images: [{ url: "/share-card", width: 1200, height: 630, type: "image/png", alt: "Aavash Lamichhane — Software Developer, Rutgers CS" }],
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Aavash Lamichhane — Software Developer",
-    description: "Rutgers CS junior and former Verizon SWE intern. Seeking Summer 2027 SWE internships.",
+    description: "Rutgers CS junior building Rotgen and ClearForge Labs. Seeking Summer 2027 SWE internships.",
     images: ["/share-card"],
   },
   robots: { index: true, follow: true },
